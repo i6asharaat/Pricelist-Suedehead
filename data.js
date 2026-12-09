@@ -16,8 +16,8 @@ export const DEFAULT_DATA = {
   homePhotos: [
     img("home-1.jpg"),
     img("home-2.jpg"),
-    img("home-3.jpg"),
     img("home-4.jpg"),
+    img("home-3.jpg"),
   ],
   pricelist: {
     wording: {
