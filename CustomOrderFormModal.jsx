@@ -281,7 +281,7 @@ export default function CustomOrderFormModal({
               type="text"
               value={themeInspo}
               onChange={(e) => setThemeInspo(e.target.value)}
-              placeholder="Emoji atau link dari channel Suedehead"
+              placeholder="Ketik disini.."
               className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4F4F6] text-[#1C1C1E] focus:outline-none focus:ring-2 focus:ring-[#007AFF]/40"
             />
             <p className="text-[12px] text-[#636366] mt-1 leading-snug">
@@ -297,7 +297,7 @@ export default function CustomOrderFormModal({
               rows={2}
               value={catatanTambahan}
               onChange={(e) => setCatatanTambahan(e.target.value)}
-              placeholder="Tulis catatan tambahan jika ada..."
+              placeholder="Tulis catatan tambahan jika ada.."
               className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4F4F6] text-[#1C1C1E] resize-none focus:outline-none focus:ring-2 focus:ring-[#007AFF]/40"
             />
           </div>
