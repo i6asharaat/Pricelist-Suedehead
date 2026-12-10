@@ -70,9 +70,9 @@ export default function CustomOrderFormModal({
 
   const compiledSellerMessage = useMemo(() => {
     const lines = [
-      `Hai atmin , aku mau custom:`,
+      `Hai atmin, aku mau custom:`,
       `Nama Customer: ${namaCustomer.trim() || "-"}`,
-      `Number Customer: ${numberCustomer.trim() || "-"}`,
+      `Nombor Customer: ${numberCustomer.trim() || "-"}`,
       `Item Order: ${itemOrder.trim() || "-"} (${formatRupiah(orderInfo.pkgPrice)})`,
     ];
 
@@ -103,7 +103,7 @@ export default function CustomOrderFormModal({
   }, [
     brandName,
     namaCustomer,
-    numberCustomer,
+    nomborCustomer,
     itemOrder,
     orderInfo.pkgPrice,
     isSelfPromote,
