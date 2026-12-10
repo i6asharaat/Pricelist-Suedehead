@@ -72,7 +72,7 @@ export default function CustomOrderFormModal({
     const lines = [
       `Hai atmin, aku mau custom:`,
       `Nama Customer: ${namaCustomer.trim() || "-"}`,
-      `Nombor Customer: ${numberCustomer.trim() || "-"}`,
+      `Number Customer: ${numberCustomer.trim() || "-"}`,
       `Item Order: ${itemOrder.trim() || "-"} (${formatRupiah(orderInfo.pkgPrice)})`,
     ];
 
@@ -103,7 +103,7 @@ export default function CustomOrderFormModal({
   }, [
     brandName,
     namaCustomer,
-    nomborCustomer,
+    numberCustomer,
     itemOrder,
     orderInfo.pkgPrice,
     isSelfPromote,
