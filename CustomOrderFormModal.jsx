@@ -70,7 +70,7 @@ export default function CustomOrderFormModal({
 
   const compiledSellerMessage = useMemo(() => {
     const lines = [
-      `Halo ${brandName}, aku mau custom:`,
+      `Hai atmin , aku mau custom:`,
       `Nama Customer: ${namaCustomer.trim() || "-"}`,
       `Number Customer: ${numberCustomer.trim() || "-"}`,
       `Item Order: ${itemOrder.trim() || "-"} (${formatRupiah(orderInfo.pkgPrice)})`,
@@ -95,8 +95,8 @@ export default function CustomOrderFormModal({
       lines.push(`   - Tambahan lain: Tidak ada`);
     }
 
-    lines.push(`4. Add theme/inspo: ${themeInspo.trim() || "-"}`);
-    lines.push(`5. Catatan tambahan: ${catatanTambahan.trim() || "-"}`);
+    lines.push(`Add theme/inspo: ${themeInspo.trim() || "-"}`);
+    lines.push(`Catatan tambahan: ${catatanTambahan.trim() || "-"}`);
     lines.push(`Total Biaya: ${formatRupiah(totalBiaya)}`);
 
     return lines.join("\n");
