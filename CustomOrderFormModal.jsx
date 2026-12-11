@@ -25,7 +25,7 @@ export default function CustomOrderFormModal({
   const wantsGreetings = isSelfPromote && greetingsOption === "Tambahkan Greetings";
   const greetingsFee = wantsGreetings
     ? orderInfo.pkgKey === "medium"
-      ? 3500
+      ? 3000
       : 2000
     : 0;
 
@@ -158,13 +158,13 @@ export default function CustomOrderFormModal({
 
           <div>
             <label className="block font-semibold text-[#1C1C1E] mb-1">
-              2. Number Customer
+              2. Nomor Customer
             </label>
             <input
               type="text"
               value={numberCustomer}
               onChange={(e) => setNumberCustomer(e.target.value)}
-              placeholder="Contoh: 0881xxxxxxxx"
+              placeholder="Contoh: 08xxxxxxxx"
               className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4F4F6] text-[#1C1C1E] focus:outline-none focus:ring-2 focus:ring-[#007AFF]/40"
             />
           </div>
@@ -187,11 +187,11 @@ export default function CustomOrderFormModal({
               <div className="flex items-center justify-between">
                 <span className="font-semibold text-[#1C1C1E]">Opsi Greetings</span>
                 <span className="text-[12px] font-semibold text-[#007AFF]">
-                  {orderInfo.pkgKey === "medium" ? "+Rp 3.500 (Medium)" : "+Rp 2.000 (Short)"}
+                  {orderInfo.pkgKey === "medium" ? "+Rp 3.000 (Medium)" : "+Rp 2.000 (Short)"}
                 </span>
               </div>
               <div className="grid grid-cols-2 gap-2">
-                {["Tambahkan Greetings", "Tidak menggunakan Greetings"].map((opt) => {
+                {["Tambahkan Greetings", "Tidak Menggunakan Greetings"].map((opt) => {
                   const active = greetingsOption === opt;
                   return (
                     <button
@@ -275,7 +275,7 @@ export default function CustomOrderFormModal({
 
           <div>
             <label className="block font-semibold text-[#1C1C1E] mb-1">
-              4. Add theme/inspo
+              4. Theme/inspo
             </label>
             <input
               type="text"
