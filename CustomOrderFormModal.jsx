@@ -98,7 +98,7 @@ export default function CustomOrderFormModal({
 
     if (isSelfPromote) {
       lines.push(
-        `   - Sapaan: ${greetingsOption}${
+        `   - Greetings: ${greetingsOption}${
           wantsGreetings ? ` (+${formatRupiah(greetingsFee)})` : ""
         }`
       );
