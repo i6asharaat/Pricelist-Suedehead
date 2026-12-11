@@ -30,7 +30,7 @@ export const DEFAULT_DATA = {
       },
       medium: {
         name: "Medium",
-        price: 3500,
+        price: 3000,
         desc: "3 sampai 4 baris. Cuman wording deskripsi, engga include Moodboard, Fake Email/Web, Instagram.",
       },
       photos: [
@@ -51,7 +51,7 @@ export const DEFAULT_DATA = {
       },
       medium: {
         name: "Medium",
-        price: 7500,
+        price: 7000,
         desc: "3 sampai 4 baris. Include Moodboard, Fake Email/Web, Instagram. (Kalo mau tambah bisa bilang di whatsapp).",
       },
       photos: [
@@ -73,7 +73,7 @@ export const DEFAULT_DATA = {
       },
       medium: {
         name: "Medium",
-        price: 2500,
+        price: 2000,
         desc: "3 sampai 4 baris buat SPM.",
       },
       photos: [
@@ -86,13 +86,16 @@ export const DEFAULT_DATA = {
     },
   },
   spotifyTracks: [
-    { id: 1, title: "Cruel Summer", artist: "Taylor Swift", album: "Lover", duration: "2:58", cover: img("cover-1.jpg"), spotifyUrl: "https://open.spotify.com/search/Cruel%20Summer%20Taylor%20Swift" },
-    { id: 2, title: "luther", artist: "Kendrick Lamar, SZA", album: "GNX", duration: "2:57", cover: img("cover-2.jpg"), spotifyUrl: "https://open.spotify.com/search/luther%20Kendrick%20Lamar" },
-    { id: 3, title: "Birds of a Feather", artist: "Billie Eilish", album: "HIT ME HARD AND SOFT", duration: "3:30", cover: img("cover-3.jpg"), spotifyUrl: "https://open.spotify.com/search/Birds%20of%20a%20Feather%20Billie%20Eilish" },
-    { id: 4, title: "Espresso", artist: "Sabrina Carpenter", album: "Short n' Sweet", duration: "2:55", cover: img("cover-4.jpg"), spotifyUrl: "https://open.spotify.com/search/Espresso%20Sabrina%20Carpenter" },
-    { id: 5, title: "Supernatural", artist: "Ariana Grande", album: "eternal sunshine", duration: "2:43", cover: img("cover-5.jpg"), spotifyUrl: "https://open.spotify.com/search/Supernatural%20Ariana%20Grande" },
-    { id: 6, title: "Nights", artist: "Frank Ocean", album: "Blonde", duration: "5:07", cover: img("cover-6.jpg"), spotifyUrl: "https://open.spotify.com/search/Nights%20Frank%20Ocean" },
-    { id: 7, title: "Apocalypse", artist: "Cigarettes After Sex", album: "Cigarettes After Sex", duration: "4:50", cover: img("cover-7.jpg"), spotifyUrl: "https://open.spotify.com/search/Apocalypse%20Cigarettes%20After%20Sex" },
+    { id: 1, title: "Circe", artist: "Zak Azoury", album: "Circe", duration: "2:12", cover: img("cover-1.jpg"), spotifyUrl: "https://open.spotify.com/track/3BaKLTlA5X7ApOxDMSZtoY?si=LkgUpAw7ScuT4U_ZPTro2Q&utm_source=copy-link&sci=spotify%3Acard-config%3A2Oa6uf9WqnQ4algzp1PZbM" },
+    { id: 2, title: "Bernadette", artist: "IAMX", album: "Bernadette", duration: "5:22", cover: img("cover-2.jpg"), spotifyUrl: "https://open.spotify.com/track/43C4RgVHrAGuEtz9uRl93u?si=obwxymUeQPG07BkeaHcX_g&utm_source=copy-link&sci=spotify%3Acard-config%3A6ESZ2sMskR1CzZFUNUP0ac" },
+    { id: 3, title: "Mis", artist: "Alex G", album: "Rules", duration: "3:20", cover: img("cover-3.jpg"), spotifyUrl: "https://open.spotify.com/track/0lGTVZfU82bYT2uJw22Kz4?si=ErUY3Xv1SBymyGUgM74hKQ&utm_source=copy-link&sci=spotify%3Acard-config%3A3Pom1llIo5X0r2fG2Y3ZMW" },
+    { id: 4, title: "Cowboys and Angels", artist: "George Michael", album: "Best Of Love Vol.11", duration: "7:11", cover: img("cover-4.jpg"), spotifyUrl: "https://open.spotify.com/track/7yMLRvucWJ2k8IiSMMua65?si=qUnEoG9wRg6f-bRTiKlD-Q&utm_source=copy-link&sci=spotify%3Acard-config%3A17DnTLNP1Rr683w4nlMzJZ" },
+    { id: 5, title: "I Dreamed I Dream", artist: "Sonic Youth", album: "Sonic Youth", duration: "5:14", cover: img("cover-5.jpg"), spotifyUrl: "https://open.spotify.com/track/3ZSBXMcdSXbTnsivHfkb1e?si=3TT067DESBmVzqNYLgssqg&utm_source=copy-link&sci=spotify%3Acard-config%3A2JwWZuTipg9KRrk1guOkaI" },
+    { id: 6, title: "Good Looking", artist: "Suki Waterhouse", album: "Good Looking", duration: "3:34", cover: img("cover-6.jpg"), spotifyUrl: "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj?si=g0cOLBqPQSCx6Ml7L7nH6Q&utm_source=copy-link&sci=spotify%3Acard-config%3A0CPMQIt1QEqV39ZTLqc1In" },
+    { id: 7, title: "Exit Music (For A Film)", artist: "Radiohead", album: "OK Computer", duration: "4:27", cover: img("cover-7.jpg"), spotifyUrl: "https://open.spotify.com/track/0z1o5L7HJx562xZSATcIpY?si=xl5_w-h7S3O4mUlEKKZOHw&utm_source=copy-link&sci=spotify%3Acard-config%3A6Q42bgTNT9kWORcpcfMvEk" },
+    { id: 8, title: "The Reason", artist: "Hoobastank", album: "The Reason (20th Anniversary)", duration: "3:52", cover: img("cover-8.jpg"), spotifyUrl: "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY?si=EA5LaFVaROG1NjXFO3UwyQ&utm_source=copy-link&sci=spotify%3Acard-config%3A6xdyG9G4kyXt1sLKQncMxl" },
+    { id: 9, title: "Babydoll", artist: "Dominic Fike", album: "Don't Forget About Me, Demos", duration: "1;37", cover: img("cover-9.jpg"), spotifyUrl: "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc?si=sw0wM8K6SamvB74XTEhZBg&utm_source=copy-link&sci=spotify%3Acard-config%3A2eD9Y93R0vooiE9J3V1STf" },
+    { id: 10, title: "Undone - The Sweater Song", artist: "Weezer", album: "Weezer", duration: "5:05", cover: img("cover-10.jpg"), spotifyUrl: "https://open.spotify.com/track/5WhtlIoxoZrMmuaWWEQhwV?si=92EDKIYWQaqg_KdxuYlJHA&utm_source=copy-link&sci=spotify%3Acard-config%3A157AlhSNKH9s9rbqAfGPB1" },
   ],
   pinterestPhotos: [
     { id: 1, url: img("pin-1.jpg"), title: "goin nyc", height: "h-44" },
