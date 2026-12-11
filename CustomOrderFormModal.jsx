@@ -9,7 +9,7 @@ const INRUSH_OPTIONS = [
   { key: "none", label: "Tidak pakai", fee: 0 },
   { key: "48", label: "48 jam", fee: 2000 },
   { key: "24", label: "24 jam", fee: 3000 },
-  { key: "6", label: "6 jam", fee: 5000 },
+  { key: "6", label: "6 jam", fee: 6000 },
 ];
 
 export default function CustomOrderFormModal({
@@ -34,12 +34,12 @@ export default function CustomOrderFormModal({
   const inrushFee = selectedInrush.fee;
 
   // Self Promote Sapaan (Greetings) state
-  const [greetingsOption, setGreetingsOption] = useState("Tidak menggunakan Sapaan");
+  const [greetingsOption, setGreetingsOption] = useState("Tidak Menggunakan Greetings");
   const isSelfPromote = orderInfo.folderKey === "selfPromote";
-  const wantsGreetings = isSelfPromote && greetingsOption === "Tambahkan Sapaan";
+  const wantsGreetings = isSelfPromote && greetingsOption === "Tambahkan Greetings";
   const greetingsFee = wantsGreetings
     ? orderInfo.pkgKey === "medium"
-      ? 3500
+      ? 3000
       : 2000
     : 0;
 
@@ -89,7 +89,7 @@ export default function CustomOrderFormModal({
         : `${selectedInrush.label} (+${formatRupiah(inrushFee)})`;
 
     const lines = [
-      `Halo ${brandName}, aku mau custom:`,
+      `Hai atmin, aku mau custom:`,
       `Nama Pelanggan: ${namaCustomer.trim() || "-"}`,
       `Nomor Pelanggan: ${numberCustomer.trim() || "-"}`,
       `Item Pesanan: ${itemOrder.trim() || "-"} (${formatRupiah(orderInfo.pkgPrice)})`,
@@ -115,8 +115,8 @@ export default function CustomOrderFormModal({
       lines.push(`   - Tambahan lain: Tidak ada`);
     }
 
-    lines.push(`4. Tema/Inspirasi: ${themeInspo.trim() || "-"}`);
-    lines.push(`5. Catatan tambahan: ${catatanTambahan.trim() || "-"}`);
+    lines.push(`Tema/Inspirasi: ${themeInspo.trim() || "-"}`);
+    lines.push(`Catatan tambahan: ${catatanTambahan.trim() || "-"}`);
     lines.push(`Total Biaya: ${formatRupiah(totalBiaya)}`);
 
     return lines.join("\n");
@@ -187,7 +187,7 @@ export default function CustomOrderFormModal({
               type="text"
               value={numberCustomer}
               onChange={(e) => setNumberCustomer(e.target.value)}
-              placeholder="Contoh: 0881xxxxxxxx"
+              placeholder="Contoh: 08xxxxxxxx"
               className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4F4F6] text-[#1C1C1E] focus:outline-none focus:ring-2 focus:ring-[#007AFF]/40"
             />
           </div>
@@ -248,7 +248,7 @@ export default function CustomOrderFormModal({
                 </span>
               </div>
               <div className="grid grid-cols-2 gap-2">
-                {["Tambahkan Sapaan", "Tidak menggunakan Sapaan"].map((opt) => {
+                {["Tambahkan Greetings", "Tidak Menggunakan Greetings"].map((opt) => {
                   const active = greetingsOption === opt;
                   return (
                     <button
