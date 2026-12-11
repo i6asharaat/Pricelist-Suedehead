@@ -44,7 +44,7 @@ export default function PricelistAppView({ data, onClose, formatRupiah, buildWaU
           <span>‹</span>
           <span>Home</span>
         </button>
-        <span className="text-[15px] font-bold text-[#1C1C1E]">Pricelist</span>
+        <span className="text-[15px] font-bold text-[#1C1C1E]">Price list</span>
         <div className="w-10" />
       </div>
 
