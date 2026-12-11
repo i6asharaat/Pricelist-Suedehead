@@ -244,7 +244,7 @@ export default function CustomOrderFormModal({
               <div className="flex items-center justify-between">
                 <span className="font-semibold text-[#1C1C1E]">Opsi Sapaan</span>
                 <span className="text-[12px] font-semibold text-[#007AFF]">
-                  {orderInfo.pkgKey === "medium" ? "+Rp 3.500 (Medium)" : "+Rp 2.000 (Short)"}
+                  {orderInfo.pkgKey === "medium" ? "+Rp 3.000 (Medium)" : "+Rp 2.000 (Short)"}
                 </span>
               </div>
               <div className="grid grid-cols-2 gap-2">
