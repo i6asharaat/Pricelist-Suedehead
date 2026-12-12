@@ -242,7 +242,7 @@ export default function CustomOrderFormModal({
           {isSelfPromote && (
             <div className="p-3 rounded-xl bg-[#F4F4F6] space-y-2">
               <div className="flex items-center justify-between">
-                <span className="font-semibold text-[#1C1C1E]">Opsi Sapaan</span>
+                <span className="font-semibold text-[#1C1C1E]">Greetings</span>
                 <span className="text-[12px] font-semibold text-[#007AFF]">
                   {orderInfo.pkgKey === "medium" ? "+Rp 3.000 (Medium)" : "+Rp 2.000 (Short)"}
                 </span>
